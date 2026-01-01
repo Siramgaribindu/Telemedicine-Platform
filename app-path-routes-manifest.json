@@ -1,0 +1,19 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/auth/check-email/page": "/auth/check-email",
+  "/auth/login/page": "/auth/login",
+  "/auth/register-doctor/page": "/auth/register-doctor",
+  "/doctor/page": "/doctor",
+  "/auth/register/page": "/auth/register",
+  "/insurance-providers/page": "/insurance-providers",
+  "/page": "/",
+  "/patient/appointments/page": "/patient/appointments",
+  "/patient/book-appointment/page": "/patient/book-appointment",
+  "/patient/insurance/add/page": "/patient/insurance/add",
+  "/patient/messages/page": "/patient/messages",
+  "/patient/insurance/page": "/patient/insurance",
+  "/patient/page": "/patient",
+  "/patient/profile/page": "/patient/profile",
+  "/patient/vital-signs/page": "/patient/vital-signs",
+  "/patient/records/page": "/patient/records"
+}

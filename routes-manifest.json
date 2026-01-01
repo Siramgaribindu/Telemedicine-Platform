@@ -1,0 +1,143 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/auth/check-email",
+      "regex": "^/auth/check\\-email(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/check\\-email(?:/)?$"
+    },
+    {
+      "page": "/auth/login",
+      "regex": "^/auth/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/login(?:/)?$"
+    },
+    {
+      "page": "/auth/register",
+      "regex": "^/auth/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/register(?:/)?$"
+    },
+    {
+      "page": "/auth/register-doctor",
+      "regex": "^/auth/register\\-doctor(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/register\\-doctor(?:/)?$"
+    },
+    {
+      "page": "/doctor",
+      "regex": "^/doctor(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/doctor(?:/)?$"
+    },
+    {
+      "page": "/insurance-providers",
+      "regex": "^/insurance\\-providers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/insurance\\-providers(?:/)?$"
+    },
+    {
+      "page": "/patient",
+      "regex": "^/patient(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient(?:/)?$"
+    },
+    {
+      "page": "/patient/appointments",
+      "regex": "^/patient/appointments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/appointments(?:/)?$"
+    },
+    {
+      "page": "/patient/book-appointment",
+      "regex": "^/patient/book\\-appointment(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/book\\-appointment(?:/)?$"
+    },
+    {
+      "page": "/patient/insurance",
+      "regex": "^/patient/insurance(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/insurance(?:/)?$"
+    },
+    {
+      "page": "/patient/insurance/add",
+      "regex": "^/patient/insurance/add(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/insurance/add(?:/)?$"
+    },
+    {
+      "page": "/patient/messages",
+      "regex": "^/patient/messages(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/messages(?:/)?$"
+    },
+    {
+      "page": "/patient/profile",
+      "regex": "^/patient/profile(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/profile(?:/)?$"
+    },
+    {
+      "page": "/patient/records",
+      "regex": "^/patient/records(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/records(?:/)?$"
+    },
+    {
+      "page": "/patient/vital-signs",
+      "regex": "^/patient/vital\\-signs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/vital\\-signs(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
